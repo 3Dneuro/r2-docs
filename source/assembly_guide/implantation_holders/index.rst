@@ -45,6 +45,10 @@ The R2metal system ships fully assembled: there is nothing to put together. Unpa
 
    Before the first surgery, clean and sterilise the metal parts as described in :ref:`user-manual-metal-cleaning`.
 
+.. note::
+
+   The rubber feed under the case are press fit and can come loose. This is to allow removal for sterilization. By design, these press fits can vary in how tight they are. If one or more rubber feed is too loose, you can secure them to the metal case with a small drop of cyanoacrylate glue.
+
 To adapt the connector baskets to your probe, see :ref:`assembly-metal-basket-customization`.
 
 
